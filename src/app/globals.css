@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari and Opera */
+}
+/* Apply Tailwind utilities with @apply */
+.react-tel-input .flag-dropdown {
+  @apply bg-gray-900 border border-gray-700;
+}
+
+.react-tel-input .flag-dropdown.open {
+  @apply bg-gray-800;
+}
+
+.react-tel-input .selected-flag {
+  @apply bg-gray-900;
+}
+
+.react-tel-input .country-list {
+  @apply bg-gray-800 border border-gray-700  text-red-700;
+}
+
+.react-tel-input .country-list .country:hover {
+  @apply bg-gray-700;
+}
